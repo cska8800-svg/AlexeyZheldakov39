@@ -1,3 +1,5 @@
+# Данные заказа для создания новой записи заказа в системе
+
 order_body = {
     "firstName": "Uchiha",
     "lastName": "Naruto",
